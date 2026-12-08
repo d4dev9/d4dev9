@@ -81,6 +81,10 @@
   <img src="./assets/skills/vercel.svg" width="52" alt="Vercel" title="Vercel">
 </p>
 
+###
+
+<h2 align="center">Contributions</h2>
+
 <p align="center">
   <img src="assets/contrib-cat.svg" alt="3D Contributions Calendar" width="100%">
 </p>
