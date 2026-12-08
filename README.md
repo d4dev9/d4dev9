@@ -80,3 +80,7 @@
   <img src="./assets/skills/docker.svg" width="52" alt="Docker" title="Docker">
   <img src="./assets/skills/vercel.svg" width="52" alt="Vercel" title="Vercel">
 </p>
+
+<p align="center">
+  <img src="assets/contrib-cat.svg" alt="3D Contributions Calendar" width="100%">
+</p>
