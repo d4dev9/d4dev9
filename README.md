@@ -88,3 +88,12 @@
 <p align="center">
   <img src="assets/contrib-cat.svg" alt="3D Contributions Calendar" width="100%">
 </p>
+
+
+      ) ) )
+     ( ( (
+   .-------.
+   |       |-.
+   |       | |
+   |       |-'
+   '-------'
