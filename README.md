@@ -13,6 +13,8 @@
   <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/d4dev9/d4dev9/main/assets/badges/commits.json" alt="Total Commits">
 </p>
 
+<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-cat-lover.svg" height="24" alt="Cat Lover badge" />
+
 <div align="center">
 
 <a href="https://ko-fi.com/dxvid9" target="_blank">
