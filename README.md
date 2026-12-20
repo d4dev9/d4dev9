@@ -87,6 +87,17 @@
 
 <h2 align="center">Contributions</h2>
 
-<p align="center">
-  <img src="assets/contrib-cat.svg" alt="3D Contributions Calendar" width="544">
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <img src="assets/contrib-cat.svg" alt="3D Contributions Calendar" width="544">
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://git.io/streak-stats">
+          <img src="https://streak-stats.demolab.com?user=d4dev9&theme=dark&hide_border=true&border_radius=6" alt="GitHub Streak">
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
