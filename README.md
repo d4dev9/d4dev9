@@ -45,12 +45,13 @@ I'm a passionate Software Developer who loves turning ideas into reality with co
 <h3>Languages</h3>
 
 <p>
-   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+    <img src="assets/pills/typescript.svg" alt="TypeScript" height="32">
+  <img src="assets/pills/javascript.svg" alt="JavaScript" height="32">
+  <img src="assets/pills/java.svg" alt="Java" height="32">
+  <img src="assets/pills/csharp.svg" alt="C#" height="32">
+  <img src="assets/pills/html.svg" alt="HTML5" height="32">
+  <img src="assets/pills/css.svg" alt="CSS3" height="32">
+
   
   <!--<img src="./assets/skills/typescript.svg" width="52" alt="TypeScript" title="TypeScript">
   <img src="./assets/skills/javascript.svg" width="52" alt="JavaScript" title="JavaScript">
