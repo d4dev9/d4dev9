@@ -45,6 +45,7 @@ I'm a passionate Software Developer who loves turning ideas into reality with co
 <h3>Languages</h3>
 
 <p>
+   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="./assets/skills/typescript.svg" width="52" alt="TypeScript" title="TypeScript">
   <img src="./assets/skills/javascript.svg" width="52" alt="JavaScript" title="JavaScript">
   <img src="./assets/skills/java.svg" width="52" alt="Java" title="Java">
