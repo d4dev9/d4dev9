@@ -2,7 +2,7 @@
   <img src="assets/d4vdev9-card.svg" alt="David, FullStack Developer, @d4dev9" width="100%">
 </p>
 
-###
+### About
 
 <img src="https://imgproxy.attic.sh/insecure/f:png/h:128/w:128/plain/https://attic.sh/ghpw1t2qgcjwfvddsdtrsg5mc3kw" width="24" height="24" alt="Coffee" align="absmiddle"> **FullStack Software Developer & AI-Driven Engineering**
 <!--<a href="https://u8views.com/github/d4dev9"><img src="https://u8views.com/api/v1/github/profiles/97483748/views/day-week-month-total-count.svg"></a>-->
