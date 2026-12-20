@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/Banner.svg" alt="DAVID — Full-stack developer" width="100%">
+  <img src="./assets/d4dev9-card.svg" alt="David, FullStack Developer, @d4dev9" width="100%">
 </p>
 
 ###
