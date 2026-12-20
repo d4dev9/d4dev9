@@ -7,15 +7,14 @@
 I'm a passionate Software Developer who loves turning ideas into reality with coding. I always got a playlist on 'cuz music's my life
 
 ミ Less talk, more commits
-
-<!--<img src="https://imgproxy.attic.sh/insecure/f:png/h:128/w:128/plain/https://attic.sh/ghpw1t2qgcjwfvddsdtrsg5mc3kw" width="24" height="24" alt="Coffee" align="absmiddle"> **FullStack Software Developer & AI-Driven Engineering**-->
+ミ Currently exploring latest in AI
 
 <!--<a href="https://u8views.com/github/d4dev9"><img src="https://u8views.com/api/v1/github/profiles/97483748/views/day-week-month-total-count.svg"></a>-->
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=d4dev9&style=flat" alt="Profile views">
   <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/d4dev9/d4dev9/main/assets/badges/badge.json" alt="Repositories">
-  <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/d4dev9/d4dev9/main/assets/badges/commits.json" alt="Total Commits">
+  <!--<img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/d4dev9/d4dev9/main/assets/badges/commits.json" alt="Total Commits">-->
 </p>
 
 <div align="center">
