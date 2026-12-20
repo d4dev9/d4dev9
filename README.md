@@ -4,7 +4,7 @@
 
 ### About
 
-I'm a passionate Software Developer who loves turning ideas into reality with coding. I love listening to music whether I'm doing.
+I'm a passionate Software Developer who loves turning ideas into reality with coding. I always got a playlist on 'cuz music's my life
 
 ミ Less talk, more commits
 
