@@ -45,51 +45,45 @@ I'm a passionate Software Developer who loves turning ideas into reality with co
 <h3>Languages</h3>
 
 <p>
-    <img src="assets/pills/typescript.svg" alt="TypeScript" height="32">
+  <img src="assets/pills/typescript.svg" alt="TypeScript" height="32">
   <img src="assets/pills/javascript.svg" alt="JavaScript" height="32">
   <img src="assets/pills/java.svg" alt="Java" height="32">
   <img src="assets/pills/csharp.svg" alt="C#" height="32">
   <img src="assets/pills/html.svg" alt="HTML5" height="32">
   <img src="assets/pills/css.svg" alt="CSS3" height="32">
-
-  
-  <!--<img src="./assets/skills/typescript.svg" width="52" alt="TypeScript" title="TypeScript">
-  <img src="./assets/skills/javascript.svg" width="52" alt="JavaScript" title="JavaScript">
-  <img src="./assets/skills/java.svg" width="52" alt="Java" title="Java">
-  <img src="./assets/skills/csharp.svg" width="52" alt="CSharp" title="C#">
-  <img src="./assets/skills/html.svg" width="52" alt="HTML5" title="HTML5">
-  <img src="./assets/skills/css.svg" width="52" alt="CSS3" title="CSS3">-->
 </p>
 
 <h3>Frontend</h3>
 
 <p>
-  <img src="./assets/skills/react.svg" width="52" alt="React" title="React">
-  <img src="./assets/skills/nextjs.svg" width="52" alt="Next.js" title="Next.js">
-  <img src="./assets/skills/angular.svg" width="52" alt="Angular" title="Angular">
-  <img src="./assets/skills/tailwind.svg" width="52" alt="Tailwind CSS" title="Tailwind CSS">
-  <img src="./assets/skills/vite.svg" width="52" alt="Vite" title="Vite">
+  <img src="assets/pills/react.svg" alt="React" height="32">
+  <img src="assets/pills/nextjs.svg" alt="Next.js" height="32">
+  <img src="assets/pills/angular.svg" alt="Angular" height="32">
+  <img src="assets/pills/tailwind.svg" alt="Tailwind CSS" height="32">
+  <img src="assets/pills/vite.svg" alt="Vite" height="32">
+
 </p>
 
 <h3>Backend</h3>
 
 <p>
-  <img src="./assets/skills/spring.svg" width="52" alt="Spring Boot" title="Spring Boot">
-  <img src="./assets/skills/nodejs.svg" width="52" alt="Node.js" title="Node.js">
-  <img src="./assets/skills/dotnet.svg" width="52" alt=".NET" title=".NET">
-  <img src="./assets/skills/postgresql.svg" width="52" alt="PostgreSQL" title="PostgreSQL">
-  <img src="./assets/skills/mysql.svg" width="52" alt="MySQL" title="MySQL">
-  <img src="./assets/skills/drizzle.svg" width="52" alt="Drizzle ORM" title="Drizzle ORM">
-  <img src="./assets/skills/prisma.svg" width="52" alt="Prisma" title="Prisma">
+  <img src="assets/pills/spring.svg" alt="Spring Boot" height="32">
+  <img src="assets/pills/nodejs.svg" alt="Node.js" height="32">
+  <img src="assets/pills/dotnet.svg" alt=".NET" height="32">
+  <img src="assets/pills/postgresql.svg" alt="PostgreSQL" height="32">
+  <img src="assets/pills/mysql.svg" alt="MySQL" height="32">
+  <img src="assets/pills/drizzle.svg" alt="Drizzle ORM" height="32">
+  <img src="assets/pills/prisma.svg" alt="Prisma" height="32">
+
 </p>
 
 <h3>Development Tools</h3>
 
 <p>
-  <img src="./assets/skills/git.svg" width="52" alt="Git" title="Git">
-  <img src="./assets/skills/github.svg" width="52" alt="GitHub" title="GitHub">
-  <img src="./assets/skills/docker.svg" width="52" alt="Docker" title="Docker">
-  <img src="./assets/skills/vercel.svg" width="52" alt="Vercel" title="Vercel">
+  <img src="assets/pills/git.svg" alt="Git" height="32">
+  <img src="assets/pills/github.svg" alt="GitHub" height="32">
+  <img src="assets/pills/docker.svg" alt="Docker" height="32">
+  <img src="assets/pills/vercel.svg" alt="Vercel" height="32">
 </p>
 
 ###
