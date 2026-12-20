@@ -6,7 +6,9 @@
 
 I'm a passionate Software Developer who loves turning ideas into reality with coding. I love listening to music whether I'm doing.
 
-<img src="https://imgproxy.attic.sh/insecure/f:png/h:128/w:128/plain/https://attic.sh/ghpw1t2qgcjwfvddsdtrsg5mc3kw" width="24" height="24" alt="Coffee" align="absmiddle"> **FullStack Software Developer & AI-Driven Engineering** 
+ミ Less talk, more commits
+
+<!--<img src="https://imgproxy.attic.sh/insecure/f:png/h:128/w:128/plain/https://attic.sh/ghpw1t2qgcjwfvddsdtrsg5mc3kw" width="24" height="24" alt="Coffee" align="absmiddle"> **FullStack Software Developer & AI-Driven Engineering**-->
 
 <!--<a href="https://u8views.com/github/d4dev9"><img src="https://u8views.com/api/v1/github/profiles/97483748/views/day-week-month-total-count.svg"></a>-->
 
