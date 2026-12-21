@@ -90,6 +90,11 @@ I'm a passionate Software Developer who loves turning ideas into reality with co
 
 <h2 align="center">Activity</h2>
 
+<p align="center">
+  <img src="assets/languages.svg" alt="Lenguajes por repositorio" width="49%">
+  <img src="assets/stats.svg" alt="Estadísticas de los últimos 12 meses" width="49%">
+</p>
+
 <div align="center">
   <table>
     <tr>
@@ -104,8 +109,3 @@ I'm a passionate Software Developer who loves turning ideas into reality with co
     </tr>
   </table>
 </div>
-
-<p align="center">
-  <img src="assets/languages.svg" alt="Lenguajes por repositorio" width="49%">
-  <img src="assets/stats.svg" alt="Estadísticas de los últimos 12 meses" width="49%">
-</p>
