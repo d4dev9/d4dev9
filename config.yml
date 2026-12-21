@@ -1,7 +1,7 @@
 # Configuración de las tarjetas. El script lee tus datos de GitHub cada día.
 user: d4dev9
-include_private: false        # true = cuenta también los repos privados (sin mostrar sus nombres)
-exclude_repos:                # repos que no quieres contar en lenguajes ni estadísticas
-  - d4dev9                    # tu README de perfil
+include_private: true 
+exclude_repos:
+  - d4dev9 
 exclude_forks: true
-top_languages: 5
+top_languages: 6
