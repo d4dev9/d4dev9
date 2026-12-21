@@ -99,7 +99,7 @@ I'm a passionate Software Developer who loves turning ideas into reality with co
   <table>
     <tr>
       <td align="center" valign="middle">
-        <img src="assets/contrib-cat.svg" alt="3D Contributions Calendar" width="544">
+        <img src="assets/contrib-cat.svg" alt="3D Contributions Calendar" width="500">
       </td>
       <td align="center" valign="middle">
         <a href="https://git.io/streak-stats">
