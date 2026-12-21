@@ -8,7 +8,7 @@ I'm a passionate Software Developer who loves turning ideas into reality with co
 
 ミ Less talk, more commits
 
-ミ Based on Peru
+ミ Based on PE
 
 ミ Currently exploring latest in AI
 
