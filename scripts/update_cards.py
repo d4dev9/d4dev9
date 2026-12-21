@@ -1,10 +1,3 @@
-"""Regenera assets/languages.svg y assets/stats.svg con datos reales de GitHub.
-
-Variables de entorno:
-  STATS_TOKEN  Personal Access Token (secreto del repo). Necesario para repos privados
-               y para contar commits, PRs e issues de forma fiable.
-  MOCK_FILE    (opcional) JSON con datos de prueba; evita llamar a la API.
-"""
 import json
 import math
 import os
@@ -127,13 +120,16 @@ def languages_svg(cfg, lang_bytes):
 
 
 def stats_svg(stats):
-    W, H = 760, 260
+    W, H = 760, 400
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Estadísticas de los últimos 12 meses">',
          f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="12" fill="#07110a" stroke="#16261b"/>',
          f'<text x="28" y="40" font-family="{MONO}" font-size="15" font-weight="700" fill="#e6f1e8">Stats</text>',
          f'<text x="88" y="40" font-family="{MONO}" font-size="12" fill="#7d8b80">last 12 months</text>']
-    base_y = 200
+    base_y = 310
     col_w = (W - 56) / len(stats)
+    cell_h = 16
+    max_rows = max((math.ceil((0 if v == 0 else max(1, round(math.log10(v + 1) * 4))) / 3) for v in stats.values()), default=0)
+    label_y = base_y - max_rows * cell_h - 22
     for i, (name, v) in enumerate(stats.items()):
         cx = 28 + col_w * i + col_w / 2
         n = 0 if v == 0 else max(1, round(math.log10(v + 1) * 4))
@@ -143,7 +139,7 @@ def stats_svg(stats):
             x = cx - (3 * (cell + gap) - gap) / 2 + col * (cell + gap)
             y = base_y - (row + 1) * (cell + gap)
             o.append(f'<rect x="{x:.1f}" y="{y}" width="{cell}" height="{cell}" rx="2" fill="#26a641"/>')
-        o.append(f'<text x="{cx}" y="{base_y - 4*16 - 16}" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="#e6f1e8">{v:,}</text>')
+        o.append(f'<text x="{cx}" y="{label_y}" text-anchor="middle" font-family="{MONO}" font-size="14" font-weight="700" fill="#e6f1e8">{v:,}</text>')
         o.append(f'<text x="{cx}" y="{base_y + 24}" text-anchor="middle" font-family="{MONO}" font-size="12" fill="#9fb5a5">{name}</text>')
     o.append(f'<text x="{W/2}" y="{base_y + 42}" text-anchor="middle" font-family="{MONO}" font-size="10" fill="#7d8b80">log scale</text>')
     o.append("</svg>")
