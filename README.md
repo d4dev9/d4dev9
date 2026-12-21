@@ -7,7 +7,9 @@
 I'm a passionate Software Developer who loves turning ideas into reality with coding. I always got a playlist on 'cuz music's my life
 
 ミ Less talk, more commits
+
 ミ Based on Peru
+
 ミ Currently exploring latest in AI
 
 <!--<a href="https://u8views.com/github/d4dev9"><img src="https://u8views.com/api/v1/github/profiles/97483748/views/day-week-month-total-count.svg"></a>-->
