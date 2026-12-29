@@ -1,6 +1,6 @@
-<p align="center">
+<!--<p align="center">
   <img src="assets/d4dev9-card.svg" alt="David, FullStack Developer, @d4dev9" width="100%">
-</p>
+</p>-->
 
 ### About
 
